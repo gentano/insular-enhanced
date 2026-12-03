@@ -20,7 +20,7 @@ android {
     compileSdk this.compileSdkVersion
 
     defaultConfig {
-        applicationId "com.oasisfeng.island"
+        applicationId "com.oasisfeng.island.enhanced"
         minSdkVersion this.minSdkVersion
         targetSdkVersion 34
         resourceConfigurations += ['en', 'zh', 'zh-rTW', 'pt-rBR']
