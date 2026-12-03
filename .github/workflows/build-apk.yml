@@ -13,12 +13,12 @@ jobs:
 
     steps:
       - name: Checkout source and submodules
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           submodules: recursive
 
       - name: Setup Java 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -35,7 +35,7 @@ jobs:
           ./gradlew :assembly:assembleCompleteFdroidDebug --console=plain
 
       - name: Upload APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: Insular-Enhanced-APK
           path: assembly/build/outputs/apk/completeFdroid/debug/*.apk
